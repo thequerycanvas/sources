@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!-- TEMPLATE. Copy this file to pNNN.html, replace every {{...}}, copy a row block once per item. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sources: {{VIDEO TITLE}} · The Query Canvas</title>
+<meta name="description" content="Sources and image credits for The Query Canvas video: {{VIDEO TITLE}}">
+<link rel="icon" href="logo.png"><style>:root{--navy:#0b1530;--navy2:#13203f;--line:#24345c;--amber:#e8a838;--grey:#c9cfdd;--muted:#8d9bbd}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--navy);color:#fff;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--amber);text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(180deg,#0e1a3a,var(--navy));border-bottom:1px solid var(--line)}
+.brand{display:flex;gap:12px;align-items:center;padding:16px 0 10px}
+.brand img{width:44px;height:44px;border-radius:50%}
+.brand b{display:block;font-size:18px;line-height:1.1}.brand span{color:var(--amber);font-size:13px;font-weight:700}
+.title{padding:6px 0 20px}.title h1{font-size:26px;line-height:1.3;margin:0 0 6px}
+.title .meta{color:var(--muted);font-size:14px}
+nav{position:sticky;top:0;z-index:5;background:rgba(11,21,48,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+nav .wrap{display:flex;gap:8px;padding-top:10px;padding-bottom:10px}
+nav a{flex:0 1 auto;color:var(--grey);font-weight:700;font-size:14px;padding:7px 14px;border:1px solid var(--line);border-radius:20px;white-space:nowrap}
+nav a:hover{color:var(--navy);background:var(--amber);border-color:var(--amber);text-decoration:none}
+section{padding:26px 0 8px}
+h2{font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--amber);margin:0 0 8px}
+.note{color:var(--grey);font-size:14px;background:var(--navy2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:8px 0 6px}
+.row{display:grid;grid-template-columns:36px 1fr;gap:10px;padding:14px 0;border-top:1px solid var(--line)}
+.num{color:var(--amber);font-weight:700}
+.t{font-weight:700}.sub{color:var(--grey);font-size:14px}.links{font-size:14px;margin-top:4px}
+.time{color:var(--amber);font-weight:700;font-variant-numeric:tabular-nums;margin-right:6px}
+.chip{display:inline-block;font-size:12px;font-weight:700;padding:1px 9px;border-radius:20px;border:1px solid var(--line);background:var(--navy2);color:var(--grey);margin:3px 6px 0 0}
+.card{background:var(--navy2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.btn{display:inline-block;padding:10px 18px;border-radius:24px;font-weight:700;font-size:15px;border:1px solid var(--amber);color:var(--amber)}
+.btn.main{background:var(--amber);color:var(--navy)}.btn:hover{text-decoration:none;filter:brightness(1.1)}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px;text-align:center;padding:20px;margin-top:30px}
+@media(min-width:1100px){.title h1{font-size:30px}}
+@media(max-width:600px){.wrap{padding:0 14px}.title h1{font-size:21px}.row{grid-template-columns:28px 1fr}
+ nav .wrap{gap:6px}nav a{flex:1 1 0;text-align:center;padding:7px 6px;font-size:13px}.btn{flex:1 1 100%;text-align:center}}</style></head><body>
+<header><div class="wrap">
+<div class="brand"><img src="logo.png" alt="The Query Canvas logo"><div><b>The Query Canvas</b><span>@the_query_canvas</span></div></div>
+<div class="title"><h1>{{VIDEO TITLE}}</h1>
+<div class="meta">Video published {{DD Mon YYYY}} · <a href="{{VIDEO LINK}}">Watch on YouTube</a></div></div>
+</div></header>
+<nav><div class="wrap"><a href="#sources">Sources</a><a href="#images">Images &amp; footage</a><a href="#about">About</a></div></nav>
+<main class="wrap">
+<section id="sources"><h2>Sources ({{N}})</h2>
+<!-- SOURCE ROW: copy once per source -->
+<div class="row"><div class="num">1</div><div><div class="t">{{OUTLET}}</div><div class="sub">Used for: {{WHAT IT SUPPORTS}}</div><div class="links"><a href="{{SOURCE URL}}">Open source</a> · <a href="https://web.archive.org/web/{{SOURCE URL}}">Archived copy</a></div></div></div>
+<div class="row"><div class="num">2</div><div><div class="t">{{OUTLET}}</div><div class="sub">Used for: {{WHAT IT SUPPORTS}}</div><div class="links"><a href="{{SOURCE URL}}">Open source</a> · <a href="https://web.archive.org/web/{{SOURCE URL}}">Archived copy</a></div></div></div>
+<div class="row"><div class="num">3</div><div><div class="t">{{OUTLET}}</div><div class="sub">Used for: {{WHAT IT SUPPORTS}}</div><div class="links"><a href="{{SOURCE URL}}">Open source</a> · <a href="https://web.archive.org/web/{{SOURCE URL}}">Archived copy</a></div></div></div>
+</section>
+<section id="images"><h2>Images &amp; footage ({{N}})</h2>
+<div class="note">Times show where each real archival image appears in the video. Illustrations, AI clips and motion graphics were made for this video and are not listed.</div>
+<!-- IMAGE ROW: copy once per image, in time order -->
+<div class="row"><div class="num">1</div><div><div><span class="time">{{M:SS–M:SS}}</span><span class="t">{{IMAGE TITLE}}</span></div><div><span class="chip">{{PLACE LABEL}}</span><span class="chip">{{LICENCE}}</span></div><div class="sub">By {{AUTHOR}} · {{SITE}}</div><div class="links"><a href="{{ORIGINAL PAGE URL}}">Original page</a></div></div></div>
+<div class="row"><div class="num">2</div><div><div><span class="time">{{M:SS–M:SS}}</span><span class="t">{{IMAGE TITLE}}</span></div><div><span class="chip">{{PLACE LABEL}}</span><span class="chip">{{LICENCE}}</span></div><div class="sub">By {{AUTHOR}} · {{SITE}}</div><div class="links"><a href="{{ORIGINAL PAGE URL}}">Original page</a></div></div></div>
+<div class="row"><div class="num">3</div><div><div><span class="time">{{M:SS–M:SS}}</span><span class="t">{{IMAGE TITLE}}</span></div><div><span class="chip">{{PLACE LABEL}}</span><span class="chip">{{LICENCE}}</span></div><div class="sub">By {{AUTHOR}} · {{SITE}}</div><div class="links"><a href="{{ORIGINAL PAGE URL}}">Original page</a></div></div></div>
+</section>
+<section id="about"><h2>About</h2>
+<div class="card"><div class="t">What we make</div><div class="sub">Hinglish documentaries on real disasters of the Indian subcontinent: what happened, minute by minute, and why the warning did or did not reach people. Every number in a video comes from a source listed on its page.</div></div>
+<div class="card"><div class="t">How to read our videos</div><div class="sub">Illustrations, AI clips and motion graphics are reconstructions. Real archival images carry a place label on screen and are listed above with their licence and original page.</div></div>
+<div class="card"><div class="t">Found a mistake?</div><div class="sub">Comment on the video with the time and the correct source. We fix this page and pin the correction.</div></div>
+<div class="card"><div class="t">Follow</div><div class="btns">
+<a class="btn main" href="https://www.youtube.com/@the_query_canvas?sub_confirmation=1">Subscribe on YouTube</a><a class="btn" href="https://www.instagram.com/the_query_canvas/">Instagram</a><a class="btn" href="https://www.facebook.com/TheQueryCanvasTQC">Facebook</a></div></div>
+</section>
+</main>
+<footer>The Query Canvas · <a href="https://www.youtube.com/@the_query_canvas?sub_confirmation=1">More videos on YouTube</a></footer>
+</body></html>
