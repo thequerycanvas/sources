@@ -44,18 +44,20 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-a
 </div></header>
 <nav><div class="wrap"><a href="#sources">Sources</a><a href="#images">Images &amp; footage</a><a href="#about">About</a></div></nav>
 <main class="wrap">
-<section id="sources"><h2>Sources ({{N}})</h2>
-<!-- SOURCE ROW: copy once per source -->
+<section id="sources"><h2>Sources ({{N SOURCES}})</h2>
+<!-- SOURCE ROWS START (copy one row per source; the pipeline repeats the first row) -->
 <div class="row"><div class="num">1</div><div><div class="t">{{OUTLET}}</div><div class="sub">Used for: {{WHAT IT SUPPORTS}}</div><div class="links"><a href="{{SOURCE URL}}">Open source</a> · <a href="https://web.archive.org/web/{{SOURCE URL}}">Archived copy</a></div></div></div>
 <div class="row"><div class="num">2</div><div><div class="t">{{OUTLET}}</div><div class="sub">Used for: {{WHAT IT SUPPORTS}}</div><div class="links"><a href="{{SOURCE URL}}">Open source</a> · <a href="https://web.archive.org/web/{{SOURCE URL}}">Archived copy</a></div></div></div>
 <div class="row"><div class="num">3</div><div><div class="t">{{OUTLET}}</div><div class="sub">Used for: {{WHAT IT SUPPORTS}}</div><div class="links"><a href="{{SOURCE URL}}">Open source</a> · <a href="https://web.archive.org/web/{{SOURCE URL}}">Archived copy</a></div></div></div>
+<!-- SOURCE ROWS END -->
 </section>
-<section id="images"><h2>Images &amp; footage ({{N}})</h2>
+<section id="images"><h2>Images &amp; footage ({{N IMAGES}})</h2>
 <div class="note">Times show where each real archival image appears in the video. Illustrations, AI clips and motion graphics were made for this video and are not listed.</div>
-<!-- IMAGE ROW: copy once per image, in time order -->
+<!-- IMAGE ROWS START (copy one row per image, in time order; the pipeline repeats the first row) -->
 <div class="row"><div class="num">1</div><div><div><span class="time">{{M:SS–M:SS}}</span><span class="t">{{IMAGE TITLE}}</span></div><div><span class="chip">{{PLACE LABEL}}</span><span class="chip">{{LICENCE}}</span></div><div class="sub">By {{AUTHOR}} · {{SITE}}</div><div class="links"><a href="{{ORIGINAL PAGE URL}}">Original page</a></div></div></div>
 <div class="row"><div class="num">2</div><div><div><span class="time">{{M:SS–M:SS}}</span><span class="t">{{IMAGE TITLE}}</span></div><div><span class="chip">{{PLACE LABEL}}</span><span class="chip">{{LICENCE}}</span></div><div class="sub">By {{AUTHOR}} · {{SITE}}</div><div class="links"><a href="{{ORIGINAL PAGE URL}}">Original page</a></div></div></div>
 <div class="row"><div class="num">3</div><div><div><span class="time">{{M:SS–M:SS}}</span><span class="t">{{IMAGE TITLE}}</span></div><div><span class="chip">{{PLACE LABEL}}</span><span class="chip">{{LICENCE}}</span></div><div class="sub">By {{AUTHOR}} · {{SITE}}</div><div class="links"><a href="{{ORIGINAL PAGE URL}}">Original page</a></div></div></div>
+<!-- IMAGE ROWS END -->
 </section>
 <section id="about"><h2>About</h2>
 <div class="card"><div class="t">What we make</div><div class="sub">Hinglish documentaries on real disasters of the Indian subcontinent: what happened, minute by minute, and why the warning did or did not reach people. Every number in a video comes from a source listed on its page.</div></div>
